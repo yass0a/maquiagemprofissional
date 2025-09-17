@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquiagem Profissional - Beleza & Loja</title>
+  <meta name="description" content="Maquiadora profissional.Atendimentos sociais, noivas, festas e editoriais. Loja com produtos selecionados.">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Barra superior -->
+  <div class="topbar">
+    <span>Agenda aberta • Pagamento via Pix, cartão e dinheiro</span>
+    <a class="topbar__cta" href="#contato">Agendar agora</a>
+  </div>
+
+  <!-- Header / Navegação -->
+  <header class="header" id="topo">
+    <a href="#topo" class="logo" aria-label="Logo Maquiagem Profissional">
+      <!-- Pequeno logotipo em SVG -->
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 20h18v2H3zM11 2l1.8 4.2L17 8l-4.2 1.8L11 14l-1.8-4.2L5 8l4.2-1.8L11 2z" fill="currentColor"/>
+      </svg>
+      <span>Make by Você</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#valores">Valores</a>
+      <a href="#loja">Loja</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" role="banner">
+    <div class="hero__content">
+      <h1>Maquiagem profissional<br><span class="grad">que realça o seu brilho</span></h1>
+      <p>Atendimento para makes sociais, noivas, formaturas, editoriais e cursos rápidos. Produtos de alta performance à venda.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#valores">Ver valores</a>
+        <a class="btn btn--ghost" href="#loja">Ir para a loja</a>
+      </div>
+    </div>
+    <div class="hero__badge">Lilás • Rosa • Preto • Branco</div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2 class="title">Sobre a profissional</h2>
+        <p>
+          Olá! Sou <strong>sua maquiadora</strong>, apaixonada por pele luminosa e acabamento impecável.
+          Atendo em estúdio e a domicílio, com higienização rigorosa e produtos profissionais.
+        </p>
+        <ul class="checks">
+          <li>Atendimento personalizado e consultoria de pele</li>
+          <li>Fixação de longa duração</li>
+          <li>Pacotes para noivas e madrinhas</li>
+        </ul>
+        <a class="btn btn--primary" href="#contato">Agendar horário</a>
+      </div>
+      <div class="card photo-card" aria-hidden="true">
+        <div class="mock-img"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="section section--tint">
+    <div class="container">
+      <h2 class="title center">Serviços</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Maquiagem Social</h3>
+          <p>Para eventos, aniversários e dia a dia com pele glow.</p>
+          <button class="btn btn--mini js-whatsapp" data-item="Maquiagem Social" data-preco="150">Agendar (R$ 150)</button>
+        </article>
+        <article class="card">
+          <h3>Maquiagem Festa</h3>
+          <p>Olho marcante, técnica de longa duração e cílios.</p>
+          <button class="btn btn--mini js-whatsapp" data-item="Maquiagem Festa" data-preco="220">Agendar (R$ 220)</button>
+        </article>
+        <article class="card">
+          <h3>Noiva</h3>
+          <p>Teste de noiva + maquiagem do grande dia.</p>
+          <button class="btn btn--mini js-whatsapp" data-item="Pacote Noiva" data-preco="890">Solicitar proposta</button>
+        </article>
+        <article class="card">
+          <h3>Curso Express</h3>
+          <p>Aula particular de automaquiagem (2h).</p>
+          <button class="btn btn--mini js-whatsapp" data-item="Curso Express (2h)" data-preco="260">Quero fazer (R$ 260)</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valores (tabela) -->
+  <section id="valores" class="section">
+    <div class="container">
+      <h2 class="title center">Tabela de valores</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Essencial</h3>
+          <p class="price">R$ 150</p>
+          <ul>
+            <li>Pele glow</li>
+            <li>Olhos suaves</li>
+            <li>Batom à escolha</li>
+          </ul>
+          <button class="btn btn--primary js-whatsapp" data-item="Plano Essencial" data-preco="150">Agendar</button>
+        </div>
+        <div class="price-card price-card--featured">
+          <div class="ribbon">+ Popular</div>
+          <h3>Completo</h3>
+          <p class="price">R$ 220</p>
+          <ul>
+            <li>Olhos elaborados</li>
+            <li>Cílios postiços</li>
+            <li>Fixação extra</li>
+          </ul>
+          <button class="btn btn--primary js-whatsapp" data-item="Plano Completo" data-preco="220">Agendar</button>
+        </div>
+        <div class="price-card">
+          <h3>VIP Noiva</h3>
+          <p class="price">R$ 890</p>
+          <ul>
+            <li>Teste de noiva</li>
+            <li>Make do grande dia</li>
+            <li>Kit retoque</li>
+          </ul>
+          <button class="btn btn--primary js-whatsapp" data-item="Plano VIP Noiva" data-preco="890">Solicitar</button>
+        </div>
+      </div>
+      <p class="note">Valores base em reais (R$). Deslocamento e adicionais sob consulta.</p>
+    </div>
+  </section>
+
+  <!-- Loja -->
+  <section id="loja" class="section section--tint">
+    <div class="container">
+      <h2 class="title center">Loja • Produtos</h2>
+      <div class="shop-grid">
+        <div class="prod card">
+          <div class="prod__img"></div>
+          <h3>Batom Mate Lilás</h3>
+          <p class="prod__price">R$ 39,90</p>
+          <button class="btn btn--mini js-buy" data-item="Batom Mate Lilás" data-preco="39.90">Comprar</button>
+        </div>
+        <div class="prod card">
+          <div class="prod_img prod_img--pink"></div>
+          <h3>Gloss Rosa Glow</h3>
+          <p class="prod__price">R$ 49,90</p>
+          <button class="btn btn--mini js-buy" data-item="Gloss Rosa Glow" data-preco="49.90">Comprar</button>
+        </div>
+        <div class="prod card">
+          <div class="prod_img prod_img--black"></div>
+          <h3>Delineador Preto</h3>
+          <p class="prod__price">R$ 59,90</p>
+          <button class="btn btn--mini js-buy" data-item="Delineador Preto" data-preco="59.90">Comprar</button>
+        </div>
+        <div class="prod card">
+          <div class="prod_img prod_img--white"></div>
+           <h3>Iluminador Pérola</h3>
+          <p class="prod__price">R$ 79,90</p>
+          <button class="btn btn--mini js-buy" data-item="Iluminador Pérola" data-preco="79.90">Comprar</button>
+        </div>
+      </div>
+      <div class="cart">
+        <span class="cart__title">Carrinho:</span>
+        <span id="cartItems">0 itens</span>
+        <button class="btn btn--ghost" id="btnCheckout">Finalizar pelo WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2 class="title center">Galeria</h2>
+      <div class="masonry">
+        <div class="tile t1"><img src="baixados.webp" alt="Make1"></div>
+        <div class="tile t2"><img src="OIP.webp" alt="make2"></div> 
+        <div class="tile t3"><img src="OIP2.jpg" alt="make3"></div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section section--tint">
+    <div class="container grid-2">
+      <div>
+        <h2 class="title">Contato & Agendamento</h2>
+        <p>Fale comigo no WhatsApp ou envie uma mensagem pelo formulário.</p>
+        <ul class="contact-list">
+          <li>📍 Atendo em estúdio e a domicílio</li>
+          <li>⏰ Seg–Sáb: 9h às 20h</li>
+          <li>💬 Resposta rápida</li>
+        </ul>
+        <a class="btn btn--primary" id="btnZapDireto" href="#">Chamar no WhatsApp</a>
+      </div>
+      <form class="form card" id="formContato">
+        <label>Nome
+          <input type="text" name="nome" required placeholder="Seu nome">
+        </label>
+        <label>WhatsApp
+          <input type="tel" name="telefone" required placeholder="(DDD) 9 9999-9999">
+        </label>
+        <label>Mensagem
+          <textarea name="mensagem" rows="4" placeholder="Conte seu objetivo ou data do evento"></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Enviar</button>
+        <small class="note">Ao enviar, abriremos seu WhatsApp com a mensagem preenchida.</small>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong>Make by Você</strong><br>
+        CNPJ 00.000.000/0000-00<br>
+        <a href="#contato">Contato</a>
+      </div>
+      <div>
+        <a href="#servicos">Serviços</a><br>
+        <a href="#valores">Valores</a><br>
+        <a href="#loja">Loja</a>
+      </div>
+      <div>
+        <span>© <span id="ano"></span> — Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <button class="fab" id="fabZap" aria-label="Abrir WhatsApp">🟣</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
